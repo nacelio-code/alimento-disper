@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SaveFood - Combata o Desperdício de Alimentos</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="navbar container">
+            <div class="logo">
+                <i class="fa-solid fa-leaf"></i> <span>SaveText</span>Food
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#simulador">Simulador</a></li>
+                    <li><a href="#dicas">Dicas Práticas</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="hero-content container">
+            <h1>Pense antes de descartar. <br><span>O planeta agradece.</span></h1>
+            <p>1/3 de toda a comida produzida no mundo vai para o lixo. Vamos mudar essa realidade juntos começando pela sua cozinha.</p>
+            <a href="#simulador" class="btn-principal">Medir Meu Impacto</a>
+        </div>
+    </section>
+
+    <section id="simulador" class="simulator-section container">
+        <div class="section-title">
+            <h2>Simulador de Impacto Oculto</h2>
+            <p>Selecione o alimento que você costuma desperdiçar e veja a quantidade de água que foi jogada fora junto com ele.</p>
+        </div>
+
+        <div class="simulator-box">
+            <div class="input-group">
+                <label for="alimento">Escolha o Alimento:</label>
+                <select id="alimento">
+                    <option value="13000">1kg de Carne Bovina</option>
+                    <option value="2500">1kg de Arroz</option>
+                    <option value="1600">1kg de Pão</option>
+                    <option value="214">1kg de Tomate</option>
+                    <option value="790">1kg de Banana</option>
+                </select>
+            </div>
+            
+            <div class="input-group">
+                <label for="quantidade">Quantidade aproximada (em kg):</label>
+                <input type="number" id="quantidade" value="1" min="0.1" step="0.1">
+            </div>
+
+            <button id="btn-calcular" class="btn-secundario">Calcular Pegada Hídrica</button>
+
+            <div id="resultado" class="result-box hidden">
+                <h3><i class="fa-solid fa-droplet"></i> Resultado:</h3>
+                <p id="texto-resultado">Desperdiçar essa quantidade equivale a gastar <strong>0 litros</strong> de água potável!</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="dicas" class="tips-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Como você pode ajudar hoje?</h2>
+                <p>Pequenas ações geram grandes revoluções. Adote estes hábitos básicos:</p>
+            </div>
+
+            <div class="grid-cards">
+                <div class="card">
+                    <i class="fa-solid fa-cart-shopping card-icon"></i>
+                    <h3>Compre Consciente</h3>
+                    <p>Faça listas antes de ir ao mercado e evite promoções do tipo "leve 3 pague 2" se forem de itens perecíveis.</p>
+                </div>
+                <div class="card">
+                    <i class="fa-solid fa-snowflake card-icon"></i>
+                    <h3>Organize a Geladeira</h3>
+                    <p>Conserve os alimentos mais antigos na frente para que sejam consumidos antes dos recém-comprados (Regra PEPS).</p>
+                </div>
+                <div class="card">
+                    <i class="fa-solid fa-utensils card-icon"></i>
+                    <h3>Aproveitamento Integral</h3>
+                    <p>Cascas de batata podem virar chips assados. Talos de couve e brócolis enriquecem sopas e arroz.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 SaveFood. Desenvolvido para um futuro mais sustentável.</p>
+            <div class="socials">
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-github"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
